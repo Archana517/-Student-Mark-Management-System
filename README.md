@@ -88,7 +88,7 @@ The system uses Spring Boot for backend development and MySQL for database manag
 
 ### 5.7 Search Student Records
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Archana517/-Student-Mark-Management-System/main/Screenshot%202026-12-03%20214117.png" width="85%" />
+  <img src=https://github.com/Archana517/-Student-Mark-Management-System/blob/main/Screenshot%202026-12-05%20205542.png />
 </p>
 
 ### 5.8 Application Output
