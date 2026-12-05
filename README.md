@@ -185,3 +185,5 @@ Alva's Institute of Engineering and Technology, Moodbidri.
   <b>Student Mark Management System</b><br>
   Developed as an academic project.
 </p>
+
+Deployment Link -[ student-mark-management-system-production-804f6c29.up.railway.app](https://student-mark-management-system-production-804f6c29.up.railway.app/)
