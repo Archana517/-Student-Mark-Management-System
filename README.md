@@ -68,7 +68,7 @@ The system uses Spring Boot for backend development and MySQL for database manag
 
 ### 5.3 Add Student Marks
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Archana517/-Student-Mark-Management-System/main/Screenshot%202026-12-03%20212529.png" width="85%" />
+  <img src=https://github.com/Archana517/-Student-Mark-Management-System/blob/main/Screenshot%202026-12-05%20205337.png />
 </p>
 
 ### 5.4 Student Records
