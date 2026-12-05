@@ -1,0 +1,51 @@
+:root {
+    --navy: #405f82;
+    --blue: #147fc1;
+}
+body {
+    background: #f3f5f9;
+    color: #293747;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.app-navbar {
+    background: var(--navy);
+}
+main.container {
+    max-width: 1250px;
+}
+.panel {
+    background: #fff;
+    border: 1px solid #e2e7ee;
+    border-radius: 10px;
+    box-shadow: 0 2px 9px rgba(30, 50, 70, .05);
+    overflow: hidden;
+}
+.panel-title {
+    padding: 14px 16px;
+    margin: 0;
+    border-bottom: 1px solid #e7ebf0;
+    font-size: 1rem;
+    font-weight: 700;
+}
+.form-label {
+    font-weight: 600;
+    font-size: .9rem;
+}
+.table thead th {
+    background: #f7f9fc;
+    color: #34465a;
+    white-space: nowrap;
+    font-size: .88rem;
+}
+.table td {
+    white-space: nowrap;
+    font-size: .9rem;
+}
+.action-btn {
+    padding: .22rem .55rem;
+    font-size: .8rem;
+}
+@media (max-width: 576px) {
+    .navbar-brand { font-size: 1rem; }
+    main.container { padding-left: 12px; padding-right: 12px; }
+}
