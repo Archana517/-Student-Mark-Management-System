@@ -81,17 +81,17 @@ The system uses Spring Boot for backend development and MySQL for database manag
   <img src=https://github.com/Archana517/-Student-Mark-Management-System/blob/main/Screenshot%202026-12-05%20205455.png />
 </p>
 
-### 5.6 Delete Student Records
+### 5.6 Update Student Records
 <p align="center">
   <img src=https://github.com/Archana517/-Student-Mark-Management-System/blob/main/Screenshot%202026-12-05%20205512.png />
 </p>
 
-### 5.7 Search Student Records
+### 5.7 Delete Student Records
 <p align="center">
   <img src=https://github.com/Archana517/-Student-Mark-Management-System/blob/main/Screenshot%202026-12-05%20205542.png />
 </p>
 
-### 5.8 Application Output
+### 5.8 Delete Student Records
 <p align="center">
   <img src=https://github.com/Archana517/-Student-Mark-Management-System/blob/main/Screenshot%202026-12-05%20205559.png />
 </p>
